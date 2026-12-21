@@ -1,11 +1,10 @@
 {
-  "version": "3.5.0",
-  "released": "2026-11-19",
+  "version": "3.5.1",
+  "released": "2026-12-21",
   "notes": [
-    "A última carga de cada exercício é automaticamente preenchida nas próximas fichas A/B/C/D/E, usando sessões antigas já salvas no mesmo navegador.",
-    "Visualização da carga anterior, data, número de séries, qualidade registrada e histórico das seis últimas cargas diretamente no cartão do exercício.",
-    "A aba Evolução agora resume a progressão de carga de cada exercício, com diferenças entre as últimas sessões registradas.",
-    "A carga pode ser alterada ou apagada; séries, repetições, RIR e execução do novo treino permanecem sem marcação automática. Manual 3.2 atualizado.",
-    "Chave de armazenamento, dados, backup, cronômetros, calendário e planos personalizados preservados."
+    "Memória por exercício: menor resultado por série e qualidade da execução pré-preenchidos com os últimos valores válidos, editáveis. RIR e séries continuam sem marcação automática.",
+    "Notificações de água e refeições corrigidas para Android por meio do service worker, com teste e status de permissão na aba Nutrição.",
+    "Retomada dos lembretes recentes ao retornar ao app; agenda recorrente para alertas com o app suspenso ou fechado.",
+    "Histórico, armazenamento local, treinos, cargas, medidas e planos preservados."
   ]
 }
