@@ -1,10 +1,10 @@
 {
-  "version": "3.5.2",
+  "version": "3.5.3",
   "released": "2026-12-21",
   "notes": [
-    "Agora o RIR e a quantidade de séries realizadas também são preenchidos com os últimos valores válidos de cada exercício.",
-    "Séries pré-marcadas respeitam a quantidade prescrita hoje e podem ser desmarcadas ou ajustadas. Confirme os valores reais antes de salvar o treino.",
-    "Mantém a memória de carga, menor resultado e execução, além das correções de notificações da versão 3.5.1.",
-    "Histórico, rascunhos existentes, cronômetros, planos, medidas e armazenamento local preservados."
+    "Novo lembrete de revisão do treino nas semanas 3, 7, 11 e no início dos ciclos seguintes, com dados dos últimos 14 dias: frequência, resultado por série, RIR e execução.",
+    "Tela inicial mostra a próxima revisão; avisos configuráveis e próximos quatro lembretes disponíveis no calendário .ics.",
+    "Manual 6.1 explica progressão automática de séries, ciclo de 12 semanas, diferenças entre plano clássico e personalizado e memória de treino.",
+    "Preserva as correções de notificações e todos os dados, treinos e preferências existentes."
   ]
 }
