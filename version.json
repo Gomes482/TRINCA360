@@ -1,11 +1,11 @@
 {
-  "version": "3.6.0",
+  "version": "3.6.1",
   "released": "2026-12-22",
   "notes": [
-    "Nova aba Sobre no rodapé de navegação, com história do projeto, metodologia do treino e inventário de funcionalidades.",
-    "Sete referências humanas com nomes e trabalhos: Brad J. Schoenfeld, Eric R. Helms, Stuart M. Phillips, Louise M. Burke, Carlos Augusto Monteiro, Patrícia Constante Jaime e Ralf Jäger; sem alegar parceria ou endosso.",
-    "Onze fontes científicas e institucionais com links oficiais, incluindo ACSM 2026, OMS, Guia Alimentar brasileiro, RIR, proteína, hidratação e MET 2024.",
-    "Explicação dos ciclos de 12 semanas, limites da personalização, hidratação, estimativas de calorias ativas, privacidade e ChatGPT externo.",
-    "Link da nova seção no Manual; dados, cargas, medidas, cronômetros, planos personalizados e recursos existentes preservados."
+    "Correção: lembretes de água e alimentação passam a distinguir aviso exibido dentro do aplicativo de notificação enviada ao sistema, permitindo reenvio dentro da janela se a permissão for concedida.",
+    "Novo diagnóstico em Nutrição: notificações permitidas/bloqueadas, app instalado, próximo horário, último envio e alertas anteriores ainda sem confirmação.",
+    "Botão de teste dos lembretes dentro do TRINCA, independente do teste de notificações do sistema.",
+    "Horários salvos reiniciam a programação do dia; preservados histórico de treino, medidas, cargas, planos, cronômetros e dados antigos.",
+    "Manual atualizado com instruções para Android e iPhone; para avisos com o app fechado, use a agenda .ics com alarmes ou serviço de push futuro (não implantado nesta versão)."
   ]
 }
