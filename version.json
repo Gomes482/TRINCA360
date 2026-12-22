@@ -1,10 +1,11 @@
 {
-  "version": "3.5.3",
-  "released": "2026-12-21",
+  "version": "3.6.0",
+  "released": "2026-12-22",
   "notes": [
-    "Novo lembrete de revisão do treino nas semanas 3, 7, 11 e no início dos ciclos seguintes, com dados dos últimos 14 dias: frequência, resultado por série, RIR e execução.",
-    "Tela inicial mostra a próxima revisão; avisos configuráveis e próximos quatro lembretes disponíveis no calendário .ics.",
-    "Manual 6.1 explica progressão automática de séries, ciclo de 12 semanas, diferenças entre plano clássico e personalizado e memória de treino.",
-    "Preserva as correções de notificações e todos os dados, treinos e preferências existentes."
+    "Nova aba Sobre no rodapé de navegação, com história do projeto, metodologia do treino e inventário de funcionalidades.",
+    "Sete referências humanas com nomes e trabalhos: Brad J. Schoenfeld, Eric R. Helms, Stuart M. Phillips, Louise M. Burke, Carlos Augusto Monteiro, Patrícia Constante Jaime e Ralf Jäger; sem alegar parceria ou endosso.",
+    "Onze fontes científicas e institucionais com links oficiais, incluindo ACSM 2026, OMS, Guia Alimentar brasileiro, RIR, proteína, hidratação e MET 2024.",
+    "Explicação dos ciclos de 12 semanas, limites da personalização, hidratação, estimativas de calorias ativas, privacidade e ChatGPT externo.",
+    "Link da nova seção no Manual; dados, cargas, medidas, cronômetros, planos personalizados e recursos existentes preservados."
   ]
 }
